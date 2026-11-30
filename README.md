@@ -677,6 +677,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [LiteLLM](https://github.com/BerriAI/litellm) - AI gateway and SDK that calls 100+ LLM APIs in OpenAI format, with load balancing and cost tracking.
 - [Agent Router (formerly Envoy AI Gateway)](https://github.com/theagentrouter/agent-router) - Unified access to generative AI services, built on Envoy Gateway.
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Open-source AI gateway with routing, retries, fallbacks and guardrails across LLM providers.
+- [Awesome AI Gateway](https://github.com/cuihuan/awesome-ai-gateway) - Handbook on how LLM gateways route, retry, cache and meter requests, with a decision tree, a reproducible cost benchmark and a curated list of 280+ gateways.
 - [Gateway API Inference Extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) - Kubernetes SIG project that adds model-aware routing to Gateway API through InferencePool.
 - [llm-d Router](https://github.com/llm-d/llm-d-router) - llm-d's scheduler that routes requests by prefix-cache hits, load and predicted latency.
 - [KEDA](https://github.com/kedacore/keda) - Event-driven Kubernetes autoscaler, often used to scale inference pods on queue depth.
