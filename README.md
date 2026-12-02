@@ -281,6 +281,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [Calculating GPU Memory for Serving LLMs](https://handbook.modular.com/getting-started/calculating-gpu-memory-for-llms/) - LLM Inference Handbook chapter on estimating weight and KV-cache memory before choosing a GPU.
 - [Accelerate Model Memory Estimator](https://huggingface.co/docs/accelerate/usage_guides/model_size_estimator) - CLI that estimates a Hub model's memory footprint across precisions without downloading weights.
 - [vLLM Optimization and Tuning](https://docs.vllm.ai/en/latest/configuration/optimization/) - Runtime controls for memory utilization, preemption, chunked prefill and batch sizes.
+- [LLM Memory Requirements](https://github.com/DanielChernov7/llm-memory-requirements) - CSV and dependency-free Python script that estimate weights, KV cache, VRAM and RAM for 11 Ollama GGUF models across 5 quantizations at 4K, 32K and 128K context, with the formula; interactive version at https://nocthost.com/tools/llm-memory-calculator.
 
 <a id="software"></a>
 
