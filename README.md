@@ -814,6 +814,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [How To Scale Your Model](https://jax-ml.github.io/scaling-book/) - TPU/GPU architecture, communication and parallelism for training and inference.
 - [The Ultra-Scale Playbook](https://huggingface.co/spaces/nanotron/ultrascale-playbook) - Hugging Face's interactive guide to parallelism and communication for training LLMs on GPU clusters.
 - [Hands-On LLM Serving and Optimization](https://www.oreilly.com/library/view/hands-on-llm-serving/9798341621480/) - **Paid book**. Chi Wang and Peiheng Hu's O'Reilly book on hosting and optimizing LLMs at scale.
+- [Hands-On Inference Engineering](https://www.systemdesign.academy/inference-engineering) - **Paid course**. Written course with labs on a rented GPU: serving Qwen3-8B with vLLM, measuring prefill and decode, KV cache sizing, batching, chunked prefill and prefix caching, then quantization, speculative decoding, SGLang and llm-d routing on Kubernetes.
 - [MIT 6.5940: TinyML and Efficient Deep Learning Computing](https://hanlab.mit.edu/courses/2024-fall-65940) - Song Han's course on pruning, quantization, distillation and efficient LLM inference.
 - [CMU 15-442/15-642: Machine Learning Systems](https://mlsyscourse.org/) - Course on the systems behind ML, from GPU programming to LLM serving.
 - [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/spring2025/) - Course that builds a language model end to end, including kernels, parallelism and inference.
