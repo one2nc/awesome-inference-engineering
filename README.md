@@ -280,6 +280,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [Artificial Analysis Hardware Benchmarks](https://artificialanalysis.ai/hardware-inference-stack/) - Independent throughput, speed and cost benchmarks of inference hardware, from datacenter systems to laptops and phones.
 - [Calculating GPU Memory for Serving LLMs](https://handbook.modular.com/getting-started/calculating-gpu-memory-for-llms/) - LLM Inference Handbook chapter on estimating weight and KV-cache memory before choosing a GPU.
 - [Accelerate Model Memory Estimator](https://huggingface.co/docs/accelerate/usage_guides/model_size_estimator) - CLI that estimates a Hub model's memory footprint across precisions without downloading weights.
+- [GPU requirements and hourly cost of open LLMs](https://gpudesk.in/run/) - GPU Desk table of each open model's weight memory at 16, 8 and 4 bits and the cheapest on-demand GPU machine with room for it, priced per hour in INR from public cloud price lists refreshed every 6 hours. Weights only; KV cache is not counted.
 - [vLLM Optimization and Tuning](https://docs.vllm.ai/en/latest/configuration/optimization/) - Runtime controls for memory utilization, preemption, chunked prefill and batch sizes.
 
 <a id="software"></a>
