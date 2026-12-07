@@ -282,6 +282,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [Accelerate Model Memory Estimator](https://huggingface.co/docs/accelerate/usage_guides/model_size_estimator) - CLI that estimates a Hub model's memory footprint across precisions without downloading weights.
 - [GPU requirements and hourly cost of open LLMs](https://gpudesk.in/run/) - GPU Desk table of each open model's weight memory at 16, 8 and 4 bits and the cheapest on-demand GPU machine with room for it, priced per hour in INR from public cloud price lists refreshed every 6 hours. Weights only; KV cache is not counted.
 - [vLLM Optimization and Tuning](https://docs.vllm.ai/en/latest/configuration/optimization/) - Runtime controls for memory utilization, preemption, chunked prefill and batch sizes.
+- [LLM Memory Requirements](https://github.com/DanielChernov7/llm-memory-requirements) - CSV and dependency-free Python script that estimate weights, KV cache, VRAM and RAM for 11 Ollama GGUF models across 5 quantizations at 4K, 32K and 128K context, with the formula; interactive version at https://nocthost.com/tools/llm-memory-calculator.
 
 <a id="software"></a>
 
