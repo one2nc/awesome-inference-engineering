@@ -365,6 +365,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [GuideLLM](https://github.com/vllm-project/guidellm) - vLLM project's tool for benchmarking deployments against realistic traffic.
 - [genai-bench](https://github.com/sgl-project/genai-bench) - SGLang's token-level benchmark for LLM serving endpoints.
 - [AIPerf](https://github.com/ai-dynamo/aiperf) - Generative AI load testing, trace replay and SLO analysis.
+- [hemmingway-bench](https://github.com/lukeckprobierts/hemmingway-bench) - MIT-licensed Node.js CLI and library for measuring TTFT, inter-token latency, and token throughput across OpenAI-compatible SSE endpoints.
 - [MLPerf Inference](https://github.com/mlcommons/inference) - Reference implementations of the MLPerf Inference benchmarks.
 - [Vidur](https://github.com/microsoft/vidur) - Simulator that estimates LLM serving performance across configurations without running them.
 - [InferenceX](https://github.com/SemiAnalysisAI/InferenceX) - SemiAnalysis's open benchmark that continuously runs inference engines across NVIDIA and AMD hardware (formerly InferenceMAX).
