@@ -824,6 +824,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [CMU 15-442/15-642: Machine Learning Systems](https://mlsyscourse.org/) - Course on the systems behind ML, from GPU programming to LLM serving.
 - [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/spring2025/) - Course that builds a language model end to end, including kernels, parallelism and inference.
 - [Programming Massively Parallel Processors](https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-323-91231-0) - **Paid book**. Hwu, Kirk and El Hajj's textbook on CUDA and parallel programming patterns.
+- [Master Inference](https://masterinference.com/learn) - **Paid course**. Hands-on course on measuring local model latency with Ollama, running a vLLM server and building a continuous batcher in Python.
 
 <a id="repositories-and-reading-lists"></a>
 
