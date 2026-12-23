@@ -337,6 +337,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 #### Apple Silicon
 
 - [MLX](https://github.com/ml-explore/mlx) - Array framework for machine learning on Apple Silicon.
+- [Locals](https://github.com/Generated-Computers/Locals) - MLX-based server for many concurrent agent requests; its decoding method ([paper](https://github.com/Generated-Computers/Locals/blob/main/Breaking_the_Space_Barrier.pdf)) writes the parts of a tool call or JSON the format already decides without running the model.
 - [vllm-metal](https://github.com/vllm-project/vllm-metal) - Community plugin for running vLLM on Apple Silicon GPUs.
 - [On-Device Llama 3.1 with Core ML](https://machinelearning.apple.com/research/core-ml-on-device-llama) - Apple's walkthrough of optimizing an LLM for on-device Core ML inference.
 
