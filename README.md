@@ -782,6 +782,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [GPU Inefficiency in AI Workloads](https://www.anyscale.com/blog/gpu-in-efficiency-in-ai-workloads) - Why production GPUs sit underutilized.
 - [Zeus](https://github.com/ml-energy/zeus) - Library for measuring and optimizing GPU energy consumption of AI workloads.
 - [ML.ENERGY Leaderboard](https://ml.energy/leaderboard/) - Energy-per-request measurements for open models across serving configurations.
+- [ModelSpeeds](https://modelspeeds.com/) - Live LLM API pricing, TTFT, and token throughput index across 80 hosted models with open JSON/CSV snapshots. Single-region CLIProxy measurements (not hardware-level engine benchmarks).
 
 <a id="batch-and-rollout"></a>
 
