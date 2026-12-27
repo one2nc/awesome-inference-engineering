@@ -843,6 +843,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [GPU MODE Lectures](https://github.com/gpu-mode/lectures) - Slides and code from the GPU MODE lecture series on CUDA, Triton and inference kernels.
 - [A Survey on Efficient Inference for Large Language Models](https://arxiv.org/abs/2404.14294) - **Paper, 2024**. Taxonomy of data-, model- and system-level inference optimizations.
 - [Awesome LLM Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) - Companion list of LLM and VLM inference papers with code.
+- [k8s-gpu-cluster-starter](https://github.com/mshew001/k8s-gpu-cluster-starter) - Read-only preflight script, manifest checker, GPU smoke-test Job, and a one-GPU vLLM starter deployment for running NVIDIA GPUs on Kubernetes.
 
 <a id="talks"></a>
 
