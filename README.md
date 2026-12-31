@@ -286,6 +286,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [vLLM Optimization and Tuning](https://docs.vllm.ai/en/latest/configuration/optimization/) - Runtime controls for memory utilization, preemption, chunked prefill and batch sizes.
 - [LLM Memory Requirements](https://github.com/DanielChernov7/llm-memory-requirements) - CSV and dependency-free Python script that estimate weights, KV cache, VRAM and RAM for 11 Ollama GGUF models across 5 quantizations at 4K, 32K and 128K context, with the formula; interactive version at https://nocthost.com/tools/llm-memory-calculator.
 - [quantized.uk VRAM Calculator](https://quantized.uk/tools/vram-calc/) - Browser calculator that estimates VRAM for local LLM inference from published GGUF file bytes, hybrid-attention and sliding-window KV cache (f16, q8_0, q4_0), MoE expert offload and multi-GPU splits, and plots VRAM and decode-speed change from 4K to 128K context.
+- [Neckrez LLM VRAM and RAM Calculator](https://neckrez.tech/tools/llm-memory-calculator) - Browser calculator that estimates GPU or system memory for local LLMs by model, quantization and context length, split into weights, KV cache and working buffers, with sizes taken from real GGUF files.
 
 <a id="software"></a>
 
