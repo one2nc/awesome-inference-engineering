@@ -688,6 +688,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [Agent Router (formerly Envoy AI Gateway)](https://github.com/theagentrouter/agent-router) - Unified access to generative AI services, built on Envoy Gateway.
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Open-source AI gateway with routing, retries, fallbacks and guardrails across LLM providers.
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway in Go and React with OpenAI- and Anthropic-compatible endpoints, upstream key-pool failover, rate limits, and prepaid usage billing.
+- [Kaeso](https://github.com/logicplanes/kaeso) - MIT Rust self-hosted AI gateway in front of provider APIs and local inference servers (vLLM, Ollama, LM Studio, llama.cpp), with hard or soft budgets and request logs.
 - [Awesome AI Gateway](https://github.com/cuihuan/awesome-ai-gateway) - Handbook on how LLM gateways route, retry, cache and meter requests, with a decision tree, a reproducible cost benchmark and a curated list of 280+ gateways.
 - [Gateway API Inference Extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) - Kubernetes SIG project that adds model-aware routing to Gateway API through InferencePool.
 - [llm-d Router](https://github.com/llm-d/llm-d-router) - llm-d's scheduler that routes requests by prefix-cache hits, load and predicted latency.
