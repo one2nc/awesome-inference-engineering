@@ -460,6 +460,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) - 8-bit and 4-bit quantization for PyTorch, widely used for QLoRA.
 - [GPTQModel](https://github.com/ModelCloud/GPTQModel) - GPTQ quantization toolkit with CUDA, ROCm, XPU and CPU backends.
 - [AutoRound](https://github.com/intel/auto-round) - Intel's sign-gradient post-training quantization for low-bit LLMs and VLMs.
+- [w4a16-triton](https://github.com/SCDO-MEL/triton-w4a16-decode) - Python/Triton INT4 weight-only LLM decode kernels with fused AWQ scaling and CUDA Graph decoding.
 
 <a id="speculative-decoding"></a>
 
