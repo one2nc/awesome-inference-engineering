@@ -844,6 +844,7 @@ Choose a path, then use the topic index for deeper reading. The order within eac
 - [GPU MODE Lectures](https://github.com/gpu-mode/lectures) - Slides and code from the GPU MODE lecture series on CUDA, Triton and inference kernels.
 - [A Survey on Efficient Inference for Large Language Models](https://arxiv.org/abs/2404.14294) - **Paper, 2024**. Taxonomy of data-, model- and system-level inference optimizations.
 - [Awesome LLM Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) - Companion list of LLM and VLM inference papers with code.
+- [private-ai-server-starter](https://github.com/mshew001/private-ai-server-starter) - Docker Compose starter for a self-hosted Ollama and Open WebUI chat server on an NVIDIA GPU, with a preflight script and a VRAM sizing cheat sheet.
 
 <a id="talks"></a>
 
